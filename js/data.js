@@ -1,6 +1,6 @@
 // Data calculations shared by the charts and the story text.
 export const COMPANIES = ['Sony', 'Microsoft', 'Nintendo'];
-export const COLORS = { Sony: '#346AA6', Microsoft: '#3A8067', Nintendo: '#BF6B34' };
+export const COLORS = { Sony: '#0070D1', Microsoft: '#107C10', Nintendo: '#E60012' };
 export const PAIRS = [
     { id: '3ds-switch', old: '3DS', newer: 'NS', label: 'Nintendo 3DS / Switch' },
     { id: 'wiiu-switch', old: 'WiiU', newer: 'NS', label: 'Wii U / Switch' },
