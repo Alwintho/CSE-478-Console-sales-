@@ -1,6 +1,8 @@
 # Passing the Controller
 
-CSE 478 console-sales project. This is the first working implementation, version 0.1.0, rather than the final submission release.
+A CSE 478 Data Visualization project that explores worldwide gaming console sales from 2006 to 2025 through six interactive, linked visualizations. The project examines company sales trends, individual console rankings, market shares, console lifecycles, and transitions between console generations.
+
+This is the final working implementation of the project (v1.0-final).
 
 ## Run locally
 
@@ -20,7 +22,7 @@ The six visualization views are an annual line chart, horizontal console ranking
 
 Year bounds and hardware type apply throughout. The story-year slider links the comparisons. Company buttons only highlight; they do not remove records or change percentage denominators. Selecting a console follows it into the heatmap, an appropriate generation pair, and the Timeline Explorer. Marks support pointer hover and keyboard focus. Press Enter or Space on an interactive mark to select it.
 
-The ribbon view uses one thickness scale for two console families and shades their shared recorded years. Missing figures are hatched. It compares sales rather than customer migration. Whether this custom technique satisfies the instructor's innovative-view definition still needs checking against the complete rubric.
+Our innovative ribbon visualization uses one thickness scale for two console families and shades their shared recorded years. Missing figures are hatched. It compares sales rather than customer migration. 
 
 The Timeline Explorer uses bubble area to represent annual estimated console sales and color to identify the company. Bubbles sharing a company and year are vertically separated to reduce overlap. Selecting a bubble updates the selected console and story year across the linked views. Hollow circles represent recorded zero sales, while missing records have no bubble.
 
@@ -65,15 +67,15 @@ Before submission, manually check all six chapter buttons; normal scrolling; poi
 
 1. Create the course repository and place these files at its root. Share the actual repository URL with the instructor using the course's specified channel. Give the instructor access if it is private.
 2. Commit working changes as the team develops them. A suggested initial commit is `Add console sales story with real VGChartz data`.
-3. Confirm the full Canvas rubric, team attribution, and innovative-view expectations. This initial version is not a guarantee that every course requirement has been met.
-4. When the reviewed final code is ready, commit and push it. Create an annotated tag such as `v1.0.0` on that final commit and push the tag:
+3. Confirm the full Canvas rubric, team attribution, and innovative-view expectations. 
+4. When the reviewed final code is ready, commit and push it. Create an annotated tag such as `v1.0-final` on that final commit and push the tag:
 
 ```sh
-git tag -a v1.0.0 -m "CSE 478 final implementation"
-git push origin v1.0.0
+git tag -a v1.0-final -m "CSE 478 final implementation"
+git push origin v1.0-final
 ```
 
-5. On GitHub, use **Releases → Draft a new release**, select `v1.0.0`, add a concise description and run instructions, then publish. Submit the exact tagged-release URL requested by the course. Make the final tag after review, not on this starter version.
+5. On GitHub, use **Releases → Draft a new release**, select `v1.0-final`, add a concise description and run instructions, then publish. Submit the exact tagged-release URL requested by the course. Make the final tag after review, not on this starter version.
 
 Official reference: [GitHub release documentation](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository).
 
